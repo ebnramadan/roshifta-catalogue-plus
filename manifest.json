@@ -1,0 +1,13 @@
+{
+  "provider_id": "plus",
+  "schema_version": 1,
+  "dataset_version": "2026-12-29-f66e055b4314",
+  "generated_at": "2026-12-29T18:01:47Z",
+  "source": "https://adwya.org/medicines",
+  "source_description": "Adwya directory and selected product pages, collected 2026-12-29",
+  "source_licence": null,
+  "attribution": "Adwya.org — Egyptian Drug Encyclopedia",
+  "product_count": 27914,
+  "file": "data/plus.json",
+  "sha256": "f66e055b43145e76a65b6f4fcca5fccc9e0023a223f2cee6cdc04bc39f6be847"
+}
